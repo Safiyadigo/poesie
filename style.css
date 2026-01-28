@@ -1,0 +1,185 @@
+/* =======================
+   Styles généraux
+======================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+/* =======================
+   En-tête
+======================= */
+header {
+    background-color: #c80000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0 0 5px 0;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* =======================
+   Menu horizontal
+======================= */
+nav {
+    background-color: white ;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #a00000;
+    text-decoration: none;
+    display: block;
+    padding: 10px 12px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #c80000;
+}
+
+/* =======================
+   Corps de la page
+======================= */
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+/* =======================
+   Aside 
+======================= */
+#menuhori {
+    flex: 1;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+
+
+aside h3 {
+    background-color: #c80000;
+    color: white;
+    padding: 8px;
+    margin: 10px 0 5px 0;
+    font-size: 14px;
+}
+
+
+aside ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+
+aside ul li {
+    border-bottom: 1px solid #ddd;
+}
+
+aside ul li a {
+    display: block;
+    padding: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #8B0000;    
+    font-weight: bold;   
+}
+
+
+aside ul li a:hover {
+    background-color: #eeeeee;
+}
+
+
+/* =======================
+   Section articles
+======================= */
+section {
+    flex: 3;
+}
+
+article {
+    margin-bottom: 30px;
+    overflow: hidden;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 20px;
+}
+
+article h2 {
+    color: #333;
+    margin-top: 0;
+}
+
+article img {
+    float: left;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    width: 115px;
+    height: auto;
+}
+
+
+article p {
+    text-align: justify; 
+    line-height: 1.6;   
+}
+
+
+
+/* =======================
+   Pied de page
+======================= */
+footer {
+    background-color: #c80000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+footer p {
+    margin: 0;
+    font-size: 12px;
+}
+
+
+
